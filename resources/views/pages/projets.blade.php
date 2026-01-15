@@ -50,8 +50,8 @@
                         </p>
                         <p class="mb-0">
                             OGDC, Gbamon LOUA Directeur Exécutif <br>
-                            e-mail: gbamonloua82@gmail.com <br>
-                            Mobile: 622 08 64 67
+                            <strong>Email: </strong> gbamonloua82@gmail.com <br>
+                           <strong> Tel: </strong> 622 08 64 67
                         </p>
 
                 </div>
@@ -86,14 +86,18 @@
                         </p>
 
                         <hr>
+                        <p class="fw-bold mb-1">
+                            Commanditaire :
+                        </p>
 
                         <p class="fw-bold mb-1">
-                            Organisation de Secours aux Personnes handicapés (OSH)
+                            Organisation de Secours aux Personnes 
+                            handicapés (OSH)
                         </p>
                         <p class="mb-0">
                             Guinée Bangaly Camara, Directeur Exécutif <br>
-                            camarabangaly914@gmail.com <br>
-                            Tél: 620 14 77 56
+                           <strong>Email:</strong> camarabangaly914@gmail.com <br>
+                          <strong> Tél: </strong>  620 14 77 56
                         </p>
                 </div>
             </div>
@@ -126,13 +130,15 @@
                         </p>
 
                         <hr>
-
+                         <p class="fw-bold mb-1">
+                            Commanditaire :
+                        </p>
                         <p class="fw-bold mb-1">
                             Kani TRAORE, Coordinatrice
                         </p>
                         <p class="mb-0">
-                            femmeshandicapeesguinee@gmail.com <br>
-                            Tél: 626 54 60 57
+                           <strong>Email:</strong> femmeshandicapeesguinee@gmail.com <br>
+                           <strong> Tél: </strong> 626 54 60 57
                         </p>
 
                 </div>
@@ -166,16 +172,18 @@
                         </p>
 
                         <hr>
-
+                         <p class="fw-bold mb-1">
+                            Commanditaire :
+                        </p>
                         <p class="fw-bold mb-1">
                            Expertise France, Germaine Pascaline
                             TOLNO, Chargée de Projet Genre
 
                         </p>
                         <p class="mb-0">
-                           germaine-pascaline.tolno@expertisefrance.fr
+                          <strong>Email:</strong> germaine-pascaline.tolno@expertisefrance.fr
                          <br>
-                            Tél: 622 27 96 61
+                          <strong>  Tél: </strong> 622 27 96 61
 
                         </p>
 
@@ -215,8 +223,8 @@
                         </p>
 
                         <p class="mb-0">
-                            younoussa.sylla@trias.ngo <br>
-                            Tél: +224 628 48 88 78
+                           <strong>Email:</strong> younoussa.sylla@trias.ngo <br>
+                           <strong> Tél: </strong>: +224 628 48 88 78
                         </p>
 
                 </div>
@@ -253,15 +261,17 @@
 
                         <hr>
 
-                        
+                        <p class="fw-bold mb-1">
+                            Commanditaire :
+                        </p>
                          <p class="fw-bold mb-1">
-                           Commanditaire:Amadou Sara Diallo, Program Development
+                           Amadou Sara Diallo, Program Development
                             Manager, SOS Village d'Enfants  
                         </p>
 
                         <p class="mb-0">
-                           AmadouSara.DIALLO@sosguinea.org <br>
-                            Tél: +224 669 39 60 02 / 622 79 79 89
+                          <strong>Email:</strong> AmadouSara.DIALLO@sosguinea.org <br>
+                          <strong>  Tél:</strong> +224 669 39 60 02 / 622 79 79 89
                         </p>
 
                 </div>
@@ -269,18 +279,18 @@
         </div>
 
 
-        {{-- PROJET 5 --}}
+        {{-- PROJET 7 --}}
         <div class="col-md-6 col-lg-4">
             <div class="card h-100 shadow-sm">
                 <img 
-                    src="{{ asset('images/project-5.jpg') }}" 
+                    src="{{ asset('images/project-7.jpg') }}" 
                     class="card-img-top"
                     style="height: 220px; object-fit: cover;"
                    
                 >
                 <div class="card-body">
                     <h5 class="fw-bold mb-1">
-                           Etude d'évaluation  projet 
+                          Diagnostic organisationnel
                         </h5>
 
                         <span class="badge bg-secondary mb-3">
@@ -288,21 +298,30 @@
                         </span>
 
                         <p class="mt-3">
-                          Etude d'évaluation du projet ''Promotion de
-                           l'entreprenariat féminin dans les filières agricole à
-                            Kindia-Forécariah et Conakry "PEFFA-KFC"
+                          Diagnostic des organisations paysannes 
+                          dans le cadre du projet d'adaptation au 
+                          changement climatique dans le Parc 
+                          National du Moyen Bafing en Guinée
+
                         </p>
 
                         <hr>
-
+                         <p class="fw-bold mb-1">
+                            Commanditaire :
+                        </p>
                         
                          <p class="fw-bold mb-1">
-                           Commanditaire: Trias Younoussa Sylla, 
+                           UPA Developpement international (UPADI) – 
+                           Projet d'adaptation au changement climatique
+                            dans le Parc National du Moyen Bafing en 
+                            Guinée 
+                            Simon Lavoie
+                         Chargé de programmes/Économiste agricole 
                         </p>
 
                         <p class="mb-0">
-                            younoussa.sylla@trias.ngo <br>
-                            Tél: +224 628 48 88 78
+                          <strong>Email:</strong>  slavoie@upadi.ca  <br>
+                           <strong> Tél:</strong> +1.514.980.3438
                         </p>
 
                 </div>

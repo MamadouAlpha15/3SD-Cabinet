@@ -200,6 +200,9 @@
                             Janvier – Février 2025: Enquête sur le niveau d'accessibilité des personnes handicapées, notamment les femmes, aux services de santé sexuelle et reproductive ainsi que leur prévalence des maladies sexuellement transmissibles, notamment le VIH/SIDA, dans les villes de Conakry et Kindia
                         </p>
                         <hr>
+                        <p class="fw-bold mb-1">
+                            Commanditaire :
+                        </p>
                         <p class="fw-bold mb-1">Organisation de Secours aux Personnes handicapés (OSH)</p>
                         <p class="mb-0">
                             Guinée Bangaly Camara, Directeur Exécutif <br>
@@ -221,6 +224,9 @@
                             Mars – Mai 2025: Etude de base sur l’accès des personnes handicapées aux services de santé sexuelle et reproductive (SSR), à l’information, à la formation, à la participation politique et à l’exposition aux violences basées sur le genre (VBG) en Guinée
                         </p>
                         <hr>
+                        <p class="fw-bold mb-1">
+                            Commanditaire :
+                        </p>
                         <p class="fw-bold mb-1">Kani TRAORE, Coordinatrice</p>
                         <p class="mb-0">
                             femmeshandicapeesguinee@gmail.com <br>
