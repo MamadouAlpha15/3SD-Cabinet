@@ -1,0 +1,23 @@
+.service-img {
+    height: 300px;                 /* 🔒 taille conservée */
+    object-fit: cover;
+    opacity: 0;
+    transition: 
+        opacity .6s ease-in-out,
+        transform .4s ease,
+        filter .4s ease;
+    
+    border-radius: 8px 8px 0 0;    /* coins élégants */
+    filter: brightness(95%);       /* image plus douce */
+}
+
+/* Apparition douce */
+.service-img.loaded {
+    opacity: 1;
+}
+
+/* Effet au survol (très chic) */
+.card:hover .service-img {
+    transform: scale(1.03);        /* léger zoom */
+    filter: brightness(100%);
+}
