@@ -97,33 +97,33 @@
         <div class="col-md-6 col-lg-4">
             <div class="card h-100 shadow-sm text-center">
                 <img
-                    src="{{ asset('images/team-3.jpg') }}"
+                    src="{{ asset('images/team-3.jpeg') }}"
                     class="card-img-top"
                     alt="Alia Yankriss Bangoura"
                     style="height: 250px; object-fit: cover;"
                 >
 
                 <div class="card-body">
-                    <h5 class="fw-bold mb-1">M. Alia Yankriss BANGOURA</h5>
+                    <h5 class="fw-bold mb-1">Rachel Sewa Yombouno </h5>
                     <p class="text-muted">
                         Chargé de la mobilisation des ressources<br>
                         et du partenariat
                     </p>
 
                     <p class="card-text">
-                        Sociologue
+                        Économiste  environmentist
                     </p>
 
                     <hr>
 
                     <p class="mb-1">
                         <strong>Téléphone :</strong><br>
-                        +224 623 98 96 57
+                        +224:622841722
                     </p>
 
                     <p class="mb-0">
                         <strong>Email :</strong><br>
-                        aliayankressb@gmail.com
+                        rachelyombouno@gmail.com
                     </p>
                 </div>
             </div>

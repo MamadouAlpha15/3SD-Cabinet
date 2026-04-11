@@ -35,13 +35,59 @@
         max-width: 100%;
         height: auto;
     }
-    .img-fluid-gm {
-       
-        max-width: 100%;
-        height: 300px;
+   /* ===================== PROJETS RECENTS ===================== */
+.bg-light {
+    background-color: #f8f9fa !important;
+}
+
+/* Conteneur flex vertical pour chaque projet */
+.row.g-4 > .col-md-4 {
+    display: flex;
+    flex-direction: column;
+}
+
+/* Images projet uniformes */
+.project-img {
+    width: 100%;
+    height: 250px;         /* même hauteur pour toutes les images */
+    object-fit: cover;      /* ne déforme pas les images */
+    border-radius: 0.5rem;
+    margin-bottom: 1rem;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.project-img:hover {
+    transform: scale(1.02);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Textes projet */
+.row.g-4 .col-md-4 h5 {
+    font-size: 1.2rem;
+    font-weight: 600;
+}
+
+.row.g-4 .col-md-4 p {
+    font-size: 0.95rem;
+    color: #555;
+}
+
+/* Badges */
+.badge {
+    font-size: 0.85rem;
+    padding: 0.4rem 0.7rem;
+}
+
+/* Responsiveness */
+@media (max-width: 768px) {
+    .project-img {
+        height: 200px;
     }
-    .img-fluid-3 {
-       
-        max-width: 100%;
-        height: 300px;
+}
+
+@media (max-width: 576px) {
+    .project-img {
+        height: 180px;
     }
+}
+
